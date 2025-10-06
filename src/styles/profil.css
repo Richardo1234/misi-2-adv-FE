@@ -1,0 +1,414 @@
+/* === BASE (MOBILE FIRST) === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgba(24, 26, 28, 1);
+  color: #fff;
+  /* padding: 20px; */
+}
+
+.main-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* === Kotak Langganan (atas di mobile) === */
+.subscribe-section {
+  background-color: rgba(61, 65, 66, 1);
+  border-radius: 16px;
+  padding: 25px;
+  text-align: center;
+  /* box-shadow: 0 0 15px rgba(255, 255, 255, 0.05); */
+}
+
+.warning-icon {
+  width: 78px;
+  height: 78px;
+  margin-bottom: 15px;
+}
+
+.subscribe-section h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.subscribe-section p {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+/* .status-box {
+  background-color: ;
+  border-radius: 12px;
+  padding: 20px;
+  width: 320px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+} */
+
+/* Susunan ikon + teks */
+.status-text {
+  display: flex;
+  align-items: flex-start; /* ikon sejajar atas */
+}
+
+/* Ikon warning */
+.warning-icon {
+  width: 78px;
+  height: 78px;
+  margin-right: 20px;
+}
+
+/* Bagian teks di kanan ikon */
+.text-content {
+  display: flex;
+  flex-direction: column; /* biar turun ke bawah */
+  align-items: flex-start;
+}
+
+.text-content span {
+  align-items: flex-start;
+  align-content: flex-start;
+}
+/* Tulisan kecil di atas */
+/* untuk Desktop */
+.status-h {
+  font-size: 12px;
+  font-weight: 500;
+  margin: 0;
+  color: #aaa;
+  display: none; /* kalau mau sembunyikan */
+}
+
+/* Tulisan Berlangganan */
+.status-h-2 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: 0%;
+  margin: 0;
+  color: rgba(255, 255, 255, 1);
+}
+
+/* Deskripsi */
+.description {
+  margin-top: 6px;
+  font-size: 14px;
+  letter-spacing: 0.2px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 1);
+  line-height: 140%;
+}
+
+.btn-berlangganan {
+  background-color: rgba(47, 51, 52, 1);
+  width: 154px;
+  height: 29px;
+  border: none;
+  color: rgba(255, 255, 255, 1);
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 48px;
+  cursor: pointer;
+  font-size: 11px;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  margin-left: 142px;
+  transition: 0.3s;
+  margin-top: 20px;
+}
+
+/* === Profil === */
+.profile-section {
+  background-color: rgba(24, 26, 28, 1);
+  /* border-radius: 16px; */
+  padding: 25px;
+  /* box-shadow: 0 0 20px rgba(255, 255, 255, 0.05); */
+}
+
+.profile-section h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 24px;
+}
+
+/* Grup input dengan ikon */
+.icon-input {
+  position: relative;
+}
+
+.icon-input input {
+  width: 100%;
+  padding: 10px 40px 10px 10px; /* ruang kanan buat ikon */
+  border: none;
+  border-radius: 8px;
+  background-color: #1e1e1e;
+  color: white;
+}
+
+/* Ikon pensil di dalam input */
+.edit-icon {
+  position: absolute;
+  right: 12px;
+  top: 35px;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  opacity: 1;
+  /* transition: 0.2s; */
+}
+
+.edit-icon:hover {
+  opacity: 1;
+}
+
+.upload-btn {
+  background-color: rgba(24, 26, 28, 1);
+  color: rgba(50, 84, 255, 1);
+  border: 1px solid rgba(50, 84, 255, 1);
+  border-radius: 48px;
+  padding: 8px 12px;
+  width: 91px;
+  height: 36px;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  margin-bottom: 5px;
+}
+
+.upload-info {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  background-color: rgba(61, 65, 66, 1);
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(34, 40, 42, 1);
+}
+
+.form-group label {
+  display: block;
+  color: rgba(157, 158, 161, 1);
+  font-size: 14px;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  /* margin-top: 6px; */
+  margin-left: 10px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(61, 65, 66, 1);
+  color: white;
+}
+.form-email input {
+  color: rgba(157, 158, 161, 1);
+}
+
+/* Tombol simpan */
+.btn-simpan {
+  width: 106px;
+  height: 42px;
+  background-color: rgba(9, 20, 122, 1);
+  color: rgba(255, 255, 255, 1);
+  border: none;
+  border-radius: 48px;
+  padding: 10px 26px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+}
+.btn-delete {
+  width: 106px;
+  height: 42px;
+  background-color: rgba(9, 20, 122, 1);
+  color: rgba(255, 255, 255, 1);
+  border: none;
+  border-radius: 48px;
+  padding: 10px 26px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+}
+
+.status-h {
+  display: none;
+}
+
+/* === Daftar Film === */
+.movie-section {
+  margin-top: 10px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.section-header h2 {
+  font-size: 18px;
+}
+
+.section-header a {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 1);
+  font-weight: 400;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  text-decoration: none;
+  display: none;
+}
+
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.movie-card {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+  object-fit: cover;
+}
+
+.badge {
+  top: 8px;
+  left: 8px;
+  position: absolute;
+  width: 45px;
+  height: 14px;
+  background-color: rgba(15, 30, 147, 1);
+  color: white;
+  font-size: 5px;
+  font-weight: 700;
+  padding: 3px 5px;
+  border-radius: 12px;
+  /* border: 0.48px solid rgba(15, 30, 147, 1); */
+  z-index: 2;
+  line-height: 140%;
+  letter-spacing: 0.1px;
+}
+
+/* === RESPONSIVE DESKTOP === */
+@media (min-width: 728px) {
+  .main-container {
+    flex-direction: column;
+    position: relative;
+  }
+
+  .profile-section {
+    width: 642px;
+    height: 428px;
+    margin-bottom: 32px;
+  }
+
+  .subscribe-section {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 500px;
+    height: 193px;
+    margin-top: 107px;
+    margin-left: 20px;
+  }
+
+  .status-h {
+    display: block;
+  }
+  .status-h-2 {
+    display: none;
+  }
+  .movie-section {
+    margin-top: 180px;
+  }
+
+  .movie-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .movie-section {
+    margin-top: 20px;
+  }
+
+  .movie-card {
+    width: calc(16.5% - 5px);
+  }
+
+  .badge {
+    top: 8px;
+    left: 8px;
+    position: absolute;
+    width: 104px;
+    height: 28px;
+    background-color: rgba(15, 30, 147, 1);
+    color: rgba(255, 255, 255, 1);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 24px;
+    /* border: 0.48px solid rgba(15, 30, 147, 1); */
+    z-index: 2;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+  }
+  .status-h {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 120%;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+  }
+  .btn-berlangganan {
+    margin-left: 285px;
+  }
+  .section-header a {
+    display: block;
+  }
+}
